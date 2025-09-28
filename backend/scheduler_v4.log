@@ -1,0 +1,214 @@
+2025-09-27 11:51:35,039 [INFO] 
+--- Phase 1: Scheduling Electives (Highest Priority) ---
+2025-09-27 11:51:35,043 [INFO] Attempting to schedule elective 'Mobile Application Development' for: B.Tech (AI)-V-A, MBA.Tech (AI)-V-M
+2025-09-27 11:51:35,043 [INFO] Assigning ELECTIVE Mobile Application Development for B.Tech (AI)-V-A, MBA.Tech (AI)-V-M to Monday, 08:00-09:00 in CR-302
+2025-09-27 11:51:35,043 [INFO] Assigning ELECTIVE Mobile Application Development for B.Tech (AI)-V-A, MBA.Tech (AI)-V-M to Tuesday, 08:00-09:00 in CR-302
+2025-09-27 11:51:35,043 [INFO] 
+--- Phase 1.5: Scheduling Elective LABS ---
+2025-09-27 11:51:35,043 [INFO] Scheduling lab for elective 'Mobile Application Development' for division B.Tech (AI)-V-A
+2025-09-27 11:51:35,043 [INFO] Assigning Mobile Application Development (Practical) for B.Tech (AI)-V-A to Wednesday, 08:00-10:00 in CL-404
+2025-09-27 11:51:35,050 [INFO] Assigning Mobile Application Development (Practical) for B.Tech (AI)-V-A to Thursday, 08:00-10:00 in CL-404
+2025-09-27 11:51:35,052 [INFO] Scheduling lab for elective 'Mobile Application Development' for division MBA.Tech (AI)-V-M
+2025-09-27 11:51:35,052 [INFO] Assigning Mobile Application Development (Practical) for MBA.Tech (AI)-V-M to Friday, 08:00-10:00 in CL-404
+2025-09-27 11:51:35,052 [INFO] Assigning Mobile Application Development (Practical) for MBA.Tech (AI)-V-M to Saturday, 08:00-10:00 in CL-404
+2025-09-27 11:51:35,052 [INFO] 
+--- Phase 2: Scheduling Visiting Faculty ---
+2025-09-27 11:51:35,052 [INFO] Assigning Computer Architecture (Theory) for B.Tech (AI)-III-A to Monday, 08:00-09:00 in CR-303
+2025-09-27 11:51:35,052 [INFO] Assigning Computer Architecture (Theory) for B.Tech (AI)-III-A to Tuesday, 08:00-09:00 in CR-303
+2025-09-27 11:51:35,052 [INFO] Assigning Computer Architecture (Theory) for MBA.Tech (AI)-III-M to Wednesday, 08:00-09:00 in CR-302
+2025-09-27 11:51:35,056 [INFO] Assigning Computer Architecture (Theory) for MBA.Tech (AI)-III-M to Thursday, 08:00-09:00 in CR-302
+2025-09-27 11:51:35,056 [INFO] Assigning Operating Systems (Theory) for MBA.Tech (AI)-III-M to Friday, 08:00-09:00 in CR-302
+2025-09-27 11:51:35,056 [INFO] Assigning Operating Systems (Theory) for MBA.Tech (AI)-III-M to Saturday, 08:00-09:00 in CR-302
+2025-09-27 11:51:35,059 [INFO] Assigning Operating Systems (Practical) for MBA.Tech (AI)-III-M to Monday, 09:00-11:00 in CL-404
+2025-09-27 11:51:35,059 [INFO] Assigning Operating Systems (Practical) for MBA.Tech (AI)-III-M to Tuesday, 09:00-11:00 in CL-404
+2025-09-27 11:51:35,059 [INFO] 
+--- Pass 3: Strict Scheduling (Subj/Day <= 3, FacCont <= 5) ---
+2025-09-27 11:51:35,059 [INFO] Assigning Discrete Mathematics (Theory) for B.Tech (AI)-III-A to Wednesday, 08:00-09:00 in CR-303
+2025-09-27 11:51:35,059 [INFO] Assigning Discrete Mathematics (Theory) for B.Tech (AI)-III-A to Thursday, 08:00-09:00 in CR-303
+2025-09-27 11:51:35,061 [INFO] Assigning Discrete Mathematics (Theory) for B.Tech (AI)-III-A to Friday, 08:00-09:00 in CR-303
+2025-09-27 11:51:35,061 [INFO] Assigning Random Processes and Estimation Techniques (Theory) for B.Tech (AI)-III-A to Saturday, 08:00-09:00 in CR-303
+2025-09-27 11:51:35,061 [INFO] Assigning Random Processes and Estimation Techniques (Theory) for B.Tech (AI)-III-A to Monday, 09:00-10:00 in CR-302
+2025-09-27 11:51:35,067 [INFO] Assigning Random Processes and Estimation Techniques (Theory) for B.Tech (AI)-III-A to Tuesday, 09:00-10:00 in CR-302
+2025-09-27 11:51:35,067 [INFO] Assigning Random Processes and Estimation Techniques (Practical) for B.Tech (AI)-III-A to Wednesday, 09:00-11:00 in CL-405
+2025-09-27 11:51:35,067 [INFO] Assigning Random Processes and Estimation Techniques (Practical) for B.Tech (AI)-III-A to Thursday, 09:00-11:00 in CL-405
+2025-09-27 11:51:35,067 [INFO] Assigning Random Processes and Estimation Techniques (Practical) for B.Tech (AI)-III-A to Friday, 09:00-11:00 in CL-405
+2025-09-27 11:51:35,067 [INFO] Assigning Operating Systems (Theory) for B.Tech (AI)-III-A to Monday, 10:00-11:00 in CR-302
+2025-09-27 11:51:35,067 [INFO] Assigning Operating Systems (Theory) for B.Tech (AI)-III-A to Tuesday, 10:00-11:00 in CR-302
+2025-09-27 11:51:35,067 [INFO] Assigning Operating Systems (Practical) for B.Tech (AI)-III-A to Saturday, 10:00-12:00 in CL-404
+2025-09-27 11:51:35,067 [INFO] Assigning Operating Systems (Practical) for B.Tech (AI)-III-A to Monday, 11:00-13:00 in CL-404
+2025-09-27 11:51:35,067 [INFO] Assigning Operating Systems (Practical) for B.Tech (AI)-III-A to Tuesday, 11:00-13:00 in CL-404
+2025-09-27 11:51:35,067 [INFO] Assigning Intelligent Systems - I (Theory) for B.Tech (AI)-III-A to Saturday, 09:00-10:00 in CR-302
+2025-09-27 11:51:35,074 [INFO] Assigning Intelligent Systems - I (Theory) for B.Tech (AI)-III-A to Wednesday, 11:00-12:00 in CR-302
+2025-09-27 11:51:35,074 [INFO] Assigning Intelligent Systems - I (Practical) for B.Tech (AI)-III-A to Thursday, 11:00-13:00 in CL-404
+2025-09-27 11:51:35,078 [INFO] Assigning Intelligent Systems - I (Practical) for B.Tech (AI)-III-A to Friday, 11:00-13:00 in CL-404
+2025-09-27 11:51:35,079 [INFO] Assigning Intelligent Systems - I (Practical) for B.Tech (AI)-III-A to Wednesday, 13:00-15:00 in CL-404
+2025-09-27 11:51:35,080 [INFO] Assigning Data Structures and Algorithms (Theory) for B.Tech (AI)-III-A to Saturday, 12:00-13:00 in CR-302
+2025-09-27 11:51:35,080 [INFO] Assigning Data Structures and Algorithms (Theory) for B.Tech (AI)-III-A to Monday, 14:00-15:00 in CR-302
+2025-09-27 11:51:35,081 [INFO] Assigning Data Structures and Algorithms (Theory) for B.Tech (AI)-III-A to Tuesday, 14:00-15:00 in CR-302
+2025-09-27 11:51:35,081 [INFO] Assigning Data Structures and Algorithms (Practical) for B.Tech (AI)-III-A to Thursday, 14:00-16:00 in CL-404
+2025-09-27 11:51:35,081 [INFO] Assigning Data Structures and Algorithms (Practical) for B.Tech (AI)-III-A to Friday, 14:00-16:00 in CL-404
+2025-09-27 11:51:35,083 [INFO] Assigning Data Structures and Algorithms (Practical) for B.Tech (AI)-III-A to Saturday, 14:00-16:00 in CL-404
+2025-09-27 11:51:35,085 [INFO] Assigning Technical Communication (Theory) for B.Tech (AI)-III-A to Monday, 15:00-16:00 in CR-302
+2025-09-27 11:51:35,085 [INFO] Assigning Discrete Mathematics (Theory) for MBA.Tech (AI)-III-M to Monday, 08:00-09:00 in CR-304
+2025-09-27 11:51:35,087 [INFO] Assigning Discrete Mathematics (Theory) for MBA.Tech (AI)-III-M to Tuesday, 08:00-09:00 in CR-304
+2025-09-27 11:51:35,087 [INFO] Assigning Discrete Mathematics (Theory) for MBA.Tech (AI)-III-M to Wednesday, 09:00-10:00 in CR-302
+2025-09-27 11:51:35,087 [INFO] Assigning Random Processes and Estimation Techniques (Theory) for MBA.Tech (AI)-III-M to Saturday, 09:00-10:00 in CR-303
+2025-09-27 11:51:35,088 [INFO] Assigning Random Processes and Estimation Techniques (Theory) for MBA.Tech (AI)-III-M to Saturday, 10:00-11:00 in CR-302
+2025-09-27 11:51:35,088 [INFO] Assigning Random Processes and Estimation Techniques (Theory) for MBA.Tech (AI)-III-M to Monday, 11:00-12:00 in CR-302
+2025-09-27 11:51:35,089 [INFO] Assigning Random Processes and Estimation Techniques (Practical) for MBA.Tech (AI)-III-M to Tuesday, 11:00-13:00 in CL-405
+2025-09-27 11:51:35,090 [INFO] Assigning Random Processes and Estimation Techniques (Practical) for MBA.Tech (AI)-III-M to Thursday, 09:00-11:00 in CL-406
+2025-09-27 11:51:35,091 [INFO] Assigning Intelligent Systems - I (Theory) for MBA.Tech (AI)-III-M to Friday, 09:00-10:00 in CR-302
+2025-09-27 11:51:35,091 [INFO] Assigning Intelligent Systems - I (Theory) for MBA.Tech (AI)-III-M to Wednesday, 10:00-11:00 in CR-302
+2025-09-27 11:51:35,091 [INFO] Assigning Intelligent Systems - I (Practical) for MBA.Tech (AI)-III-M to Saturday, 11:00-13:00 in CL-405
+2025-09-27 11:51:35,091 [INFO] Assigning Intelligent Systems - I (Practical) for MBA.Tech (AI)-III-M to Friday, 10:00-12:00 in CL-406
+2025-09-27 11:51:35,091 [INFO] Assigning Data Structures and Algorithms (Theory) for MBA.Tech (AI)-III-M to Wednesday, 11:00-12:00 in CR-303
+2025-09-27 11:51:35,091 [INFO] Assigning Data Structures and Algorithms (Theory) for MBA.Tech (AI)-III-M to Thursday, 11:00-12:00 in CR-302
+2025-09-27 11:51:35,091 [INFO] Assigning Data Structures and Algorithms (Theory) for MBA.Tech (AI)-III-M to Monday, 12:00-13:00 in CR-302
+2025-09-27 11:51:35,091 [INFO] Assigning Data Structures and Algorithms (Practical) for MBA.Tech (AI)-III-M to Wednesday, 13:00-15:00 in CL-405
+2025-09-27 11:51:35,091 [INFO] Assigning Data Structures and Algorithms (Practical) for MBA.Tech (AI)-III-M to Monday, 15:00-17:00 in CL-404
+2025-09-27 11:51:35,091 [INFO] Assigning Technical Communication (Theory) for MBA.Tech (AI)-III-M to Thursday, 12:00-13:00 in CR-302
+2025-09-27 11:51:35,100 [INFO] Assigning Computer Network (Theory) for B.Tech (AI)-V-A to Saturday, 08:00-09:00 in CR-304
+2025-09-27 11:51:35,100 [INFO] Assigning Computer Network (Theory) for B.Tech (AI)-V-A to Monday, 09:00-10:00 in CR-303
+2025-09-27 11:51:35,101 [INFO] Assigning Computer Network (Practical) for B.Tech (AI)-V-A to Tuesday, 09:00-11:00 in CL-405
+2025-09-27 11:51:35,101 [INFO] Assigning Computer Network (Practical) for B.Tech (AI)-V-A to Friday, 09:00-11:00 in CL-407
+2025-09-27 11:51:35,101 [INFO] Assigning Computer Network (Practical) for B.Tech (AI)-V-A to Saturday, 09:00-11:00 in CL-405
+2025-09-27 11:51:35,101 [INFO] Assigning Deep Learning (Theory) for B.Tech (AI)-V-A to Friday, 08:00-09:00 in CR-304
+2025-09-27 11:51:35,101 [INFO] Assigning Deep Learning (Theory) for B.Tech (AI)-V-A to Monday, 10:00-11:00 in CR-303
+2025-09-27 11:51:35,101 [INFO] Assigning Deep Learning (Practical) for B.Tech (AI)-V-A to Wednesday, 11:00-13:00 in CL-404
+2025-09-27 11:51:35,101 [INFO] Assigning Deep Learning (Practical) for B.Tech (AI)-V-A to Thursday, 11:00-13:00 in CL-405
+2025-09-27 11:51:35,101 [INFO] Assigning Deep Learning (Practical) for B.Tech (AI)-V-A to Friday, 11:00-13:00 in CL-405
+2025-09-27 11:51:35,105 [INFO] Assigning Natural Language Processing (Theory) for B.Tech (AI)-V-A to Wednesday, 10:00-11:00 in CR-303
+2025-09-27 11:51:35,105 [INFO] Assigning Natural Language Processing (Theory) for B.Tech (AI)-V-A to Thursday, 10:00-11:00 in CR-302
+2025-09-27 11:51:35,113 [INFO] Assigning Natural Language Processing (Practical) for B.Tech (AI)-V-A to Monday, 11:00-13:00 in CL-405
+2025-09-27 11:51:35,113 [INFO] Assigning Natural Language Processing (Practical) for B.Tech (AI)-V-A to Tuesday, 11:00-13:00 in CL-406
+2025-09-27 11:51:35,115 [INFO] Assigning Natural Language Processing (Practical) for B.Tech (AI)-V-A to Saturday, 11:00-13:00 in CL-406
+2025-09-27 11:51:35,115 [INFO] Assigning Web Programming (Theory) for B.Tech (AI)-V-A to Monday, 14:00-15:00 in CR-303
+2025-09-27 11:51:35,126 [INFO] Assigning Web Programming (Theory) for B.Tech (AI)-V-A to Tuesday, 14:00-15:00 in CR-303
+2025-09-27 11:51:35,126 [INFO] Assigning Web Programming (Practical) for B.Tech (AI)-V-A to Thursday, 14:00-16:00 in CC-101
+2025-09-27 11:51:35,129 [INFO] Assigning Design and Analysis of Algorithms (Theory) for B.Tech (AI)-V-A to Tuesday, 15:00-16:00 in CR-302
+2025-09-27 11:51:35,129 [INFO] Assigning Design and Analysis of Algorithms (Theory) for B.Tech (AI)-V-A to Wednesday, 15:00-16:00 in CR-302
+2025-09-27 11:51:35,129 [INFO] Assigning Design and Analysis of Algorithms (Practical) for B.Tech (AI)-V-A to Wednesday, 16:00-18:00 in CL-404
+2025-09-27 11:51:35,129 [INFO] Assigning Design and Analysis of Algorithms (Practical) for B.Tech (AI)-V-A to Friday, 16:00-18:00 in CL-404
+2025-09-27 11:51:35,129 [INFO] Assigning Cryptography and Network Security (Theory) for B.Tech (AI)-V-A to Friday, 14:00-15:00 in CR-302
+2025-09-27 11:51:35,134 [INFO] Assigning Cryptography and Network Security (Theory) for B.Tech (AI)-V-A to Saturday, 14:00-15:00 in CR-302
+2025-09-27 11:51:35,135 [INFO] Assigning Cryptography and Network Security (Practical) for B.Tech (AI)-V-A to Saturday, 15:00-17:00 in CC-101
+2025-09-27 11:51:35,135 [INFO] Assigning Computer Network (Theory) for MBA.Tech (AI)-V-M to Thursday, 09:00-10:00 in CR-302
+2025-09-27 11:51:35,136 [INFO] Assigning Computer Network (Theory) for MBA.Tech (AI)-V-M to Monday, 10:00-11:00 in CR-304
+2025-09-27 11:51:35,136 [INFO] Assigning Computer Network (Practical) for MBA.Tech (AI)-V-M to Wednesday, 10:00-12:00 in CL-406
+2025-09-27 11:51:35,136 [INFO] Assigning Computer Network (Practical) for MBA.Tech (AI)-V-M to Thursday, 10:00-12:00 in CL-407
+2025-09-27 11:51:35,136 [INFO] Assigning Deep Learning (Theory) for MBA.Tech (AI)-V-M to Wednesday, 08:00-09:00 in CR-304
+2025-09-27 11:51:35,136 [INFO] Assigning Deep Learning (Theory) for MBA.Tech (AI)-V-M to Thursday, 08:00-09:00 in CR-304
+2025-09-27 11:51:35,136 [INFO] Assigning Deep Learning (Practical) for MBA.Tech (AI)-V-M to Saturday, 11:00-13:00 in CL-407
+2025-09-27 11:51:35,142 [INFO] Assigning Deep Learning (Practical) for MBA.Tech (AI)-V-M to Monday, 12:00-14:00 in CL-406
+2025-09-27 11:51:35,142 [INFO] Assigning Natural Language Processing (Theory) for MBA.Tech (AI)-V-M to Monday, 09:00-10:00 in CR-304
+2025-09-27 11:51:35,142 [INFO] Assigning Natural Language Processing (Theory) for MBA.Tech (AI)-V-M to Tuesday, 09:00-10:00 in CR-303
+2025-09-27 11:51:35,142 [INFO] Assigning Natural Language Processing (Practical) for MBA.Tech (AI)-V-M to Friday, 10:00-12:00 in CL-403
+2025-09-27 11:51:35,145 [INFO] Assigning Natural Language Processing (Practical) for MBA.Tech (AI)-V-M to Wednesday, 12:00-14:00 in CL-406
+2025-09-27 11:51:35,145 [INFO] Assigning Design and Analysis of Algorithms (Theory) for MBA.Tech (AI)-V-M to Tuesday, 10:00-11:00 in CR-303
+2025-09-27 11:51:35,145 [INFO] Assigning Design and Analysis of Algorithms (Theory) for MBA.Tech (AI)-V-M to Saturday, 10:00-11:00 in CR-303
+2025-09-27 11:51:35,145 [INFO] Assigning Design and Analysis of Algorithms (Practical) for MBA.Tech (AI)-V-M to Tuesday, 11:00-13:00 in CC-101
+2025-09-27 11:51:35,145 [INFO] Assigning Applied Time Series Analysis (Theory) for B.Tech (AI)-VII-A to Tuesday, 11:00-12:00 in CR-302
+2025-09-27 11:51:35,145 [INFO] Assigning Applied Time Series Analysis (Theory) for B.Tech (AI)-VII-A to Friday, 11:00-12:00 in CR-302
+2025-09-27 11:51:35,147 [INFO] Assigning Applied Time Series Analysis (Practical) for B.Tech (AI)-VII-A to Monday, 11:00-13:00 in CL-407
+2025-09-27 11:51:35,147 [INFO] Assigning Applied Time Series Analysis (Practical) for B.Tech (AI)-VII-A to Saturday, 11:00-13:00 in CL-403
+2025-09-27 11:51:35,148 [INFO] Assigning Computer Vision (Theory) for B.Tech (AI)-VII-A to Tuesday, 08:00-09:00 in CR-305
+2025-09-27 11:51:35,149 [INFO] Assigning Computer Vision (Theory) for B.Tech (AI)-VII-A to Tuesday, 10:00-11:00 in CR-304
+2025-09-27 11:51:35,149 [INFO] Assigning Computer Vision (Practical) for B.Tech (AI)-VII-A to Wednesday, 14:00-16:00 in CL-406
+2025-09-27 11:51:35,151 [INFO] Assigning Computer Vision (Practical) for B.Tech (AI)-VII-A to Thursday, 14:00-16:00 in CL-405
+2025-09-27 11:51:35,151 [INFO] Assigning Advanced Topics in Machine Learning (Theory) for B.Tech (AI)-VII-A to Friday, 08:00-09:00 in CR-305
+2025-09-27 11:51:35,153 [INFO] Assigning Advanced Topics in Machine Learning (Theory) for B.Tech (AI)-VII-A to Saturday, 08:00-09:00 in CR-305
+2025-09-27 11:51:35,155 [INFO] Assigning Advanced Topics in Machine Learning (Practical) for B.Tech (AI)-VII-A to Saturday, 09:00-11:00 in CL-406
+2025-09-27 11:51:35,155 [INFO] Assigning Advanced Topics in Machine Learning (Practical) for B.Tech (AI)-VII-A to Thursday, 11:00-13:00 in CL-406
+2025-09-27 11:51:35,155 [INFO] Assigning Recommendation Systems (Theory) for B.Tech (AI)-VII-A to Monday, 08:00-09:00 in CR-305
+2025-09-27 11:51:35,155 [INFO] Assigning Recommendation Systems (Theory) for B.Tech (AI)-VII-A to Monday, 09:00-10:00 in CR-305
+2025-09-27 11:51:35,155 [INFO] Assigning Recommendation Systems (Practical) for B.Tech (AI)-VII-A to Wednesday, 10:00-12:00 in CL-407
+2025-09-27 11:51:35,155 [INFO] Assigning Recommendation Systems (Practical) for B.Tech (AI)-VII-A to Friday, 12:00-14:00 in CL-406
+2025-09-27 11:51:35,157 [INFO] Assigning Big Data Analytics (Theory) for B.Tech (AI)-VII-A to Wednesday, 08:00-09:00 in CR-305
+2025-09-27 11:51:35,158 [INFO] Assigning Big Data Analytics (Theory) for B.Tech (AI)-VII-A to Thursday, 08:00-09:00 in CR-305
+2025-09-27 11:51:35,158 [INFO] Assigning Big Data Analytics (Practical) for B.Tech (AI)-VII-A to Friday, 14:00-16:00 in CL-405
+2025-09-27 11:51:35,158 [INFO] Assigning Big Data Analytics (Practical) for B.Tech (AI)-VII-A to Saturday, 14:00-16:00 in CL-405
+2025-09-27 11:51:35,158 [INFO] Assigning Reinforcement Learning (Theory) for B.Tech (AI)-VII-A to Tuesday, 09:00-10:00 in CR-304
+2025-09-27 11:51:35,158 [INFO] Assigning Reinforcement Learning (Theory) for B.Tech (AI)-VII-A to Thursday, 09:00-10:00 in CR-303
+2025-09-27 11:51:35,158 [ERROR] FAILED to schedule Lab for Reinforcement Learning (Prof. Prateeksha Shanoj) in B.Tech (AI)-VII-A
+2025-09-27 11:51:35,161 [INFO] Assigning DevOps (Theory) for B.Tech (AI)-VII-A to Wednesday, 09:00-10:00 in CR-303
+2025-09-27 11:51:35,163 [INFO] Assigning DevOps (Theory) for B.Tech (AI)-VII-A to Friday, 09:00-10:00 in CR-303
+2025-09-27 11:51:35,163 [INFO] Assigning DevOps (Theory) for B.Tech (AI)-VII-A to Monday, 10:00-11:00 in CR-305
+2025-09-27 11:51:35,163 [INFO] Assigning DevOps (Theory) for B.Tech (AI)-VII-A to Thursday, 10:00-11:00 in CR-303
+2025-09-27 11:51:35,163 [INFO] Assigning DevOps (Practical) for B.Tech (AI)-VII-A to Tuesday, 13:00-15:00 in CC-101
+2025-09-27 11:51:35,167 [WARNING] 
+--- Pass 4: Faculty Relaxation (FacCont <= 6) ---
+2025-09-27 11:51:35,167 [ERROR] FAILED to schedule Lab for Reinforcement Learning (Prof. Prateeksha Shanoj) in B.Tech (AI)-VII-A
+2025-09-27 11:51:35,167 [WARNING] 
+--- Pass 5: Subject Relaxation (Subj/Day <= 4) ---
+2025-09-27 11:51:35,167 [ERROR] FAILED to schedule Lab for Reinforcement Learning (Prof. Prateeksha Shanoj) in B.Tech (AI)-VII-A
+2025-09-27 11:51:35,168 [WARNING] --- Diagnostic Report for Unscheduled Session ---
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 08:00-09:00: Division busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 09:00-10:00: Faculty busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 10:00-11:00: Faculty busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 11:00-12:00: Faculty busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 12:00-13:00: Division busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 13:00-14:00: Faculty busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 14:00-15:00: Faculty busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 15:00-16:00: Faculty busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Friday, 16:00-17:00: Faculty busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Monday, 08:00-09:00: Division busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Monday, 09:00-10:00: Division busy
+2025-09-27 11:51:35,168 [WARNING]   - Slot Monday, 10:00-11:00: Division busy
+2025-09-27 11:51:35,175 [WARNING]   - Slot Monday, 11:00-12:00: Faculty busy
+2025-09-27 11:51:35,177 [WARNING]   - Slot Monday, 12:00-13:00: Faculty busy
+2025-09-27 11:51:35,177 [WARNING]   - Slot Monday, 13:00-14:00: Faculty busy
+2025-09-27 11:51:35,177 [WARNING]   - Slot Monday, 14:00-15:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Monday, 15:00-16:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Monday, 16:00-17:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 08:00-09:00: Division busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 09:00-10:00: Division busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 10:00-11:00: Division busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 11:00-12:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 12:00-13:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 13:00-14:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 14:00-15:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 15:00-16:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Saturday, 16:00-17:00: Exceeds max daily hours (8h) for students
+2025-09-27 11:51:35,178 [WARNING]   - Slot Thursday, 08:00-09:00: Faculty busy
+2025-09-27 11:51:35,178 [WARNING]   - Slot Thursday, 09:00-10:00: Faculty busy
+2025-09-27 11:51:35,182 [WARNING]   - Slot Thursday, 10:00-11:00: Faculty busy
+2025-09-27 11:51:35,182 [WARNING]   - Slot Thursday, 11:00-12:00: Faculty busy
+2025-09-27 11:51:35,182 [WARNING]   - Slot Thursday, 12:00-13:00: Division busy
+2025-09-27 11:51:35,182 [WARNING]   - Slot Thursday, 13:00-14:00: Faculty busy
+2025-09-27 11:51:35,182 [WARNING]   - Slot Thursday, 14:00-15:00: Faculty busy
+2025-09-27 11:51:35,182 [WARNING]   - Slot Thursday, 15:00-16:00: Faculty busy
+2025-09-27 11:51:35,184 [WARNING]   - Slot Thursday, 16:00-17:00: Exceeds max daily hours (8h) for students
+2025-09-27 11:51:35,184 [WARNING]   - Slot Tuesday, 08:00-09:00: Faculty busy
+2025-09-27 11:51:35,186 [WARNING]   - Slot Tuesday, 09:00-10:00: Faculty busy
+2025-09-27 11:51:35,187 [WARNING]   - Slot Tuesday, 10:00-11:00: Division busy
+2025-09-27 11:51:35,188 [WARNING]   - Slot Tuesday, 11:00-12:00: Division busy
+2025-09-27 11:51:35,188 [WARNING]   - Slot Tuesday, 12:00-13:00: Division busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Tuesday, 13:00-14:00: Faculty busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Tuesday, 14:00-15:00: Faculty busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Tuesday, 15:00-16:00: Faculty busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Tuesday, 16:00-17:00: Exceeds faculty workday span (8h)
+2025-09-27 11:51:35,189 [WARNING]   - Slot Wednesday, 08:00-09:00: Division busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Wednesday, 09:00-10:00: Division busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Wednesday, 10:00-11:00: Faculty busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Wednesday, 11:00-12:00: Faculty busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Wednesday, 12:00-13:00: Faculty busy
+2025-09-27 11:51:35,189 [WARNING]   - Slot Wednesday, 13:00-14:00: Faculty busy
+2025-09-27 11:51:35,192 [WARNING]   - Slot Wednesday, 14:00-15:00: Faculty busy
+2025-09-27 11:51:35,192 [WARNING]   - Slot Wednesday, 15:00-16:00: Faculty busy
+2025-09-27 11:51:35,192 [WARNING]   - Slot Wednesday, 16:00-17:00: Faculty busy
+2025-09-27 11:51:35,196 [WARNING] --- End of Report ---
+2025-09-27 11:51:35,341 [INFO] Exported styled timetable for B.Tech (AI)-III-A -> outputs/divisions_timetable.json\timetable_B.Tech_AI-III-A.xlsx
+2025-09-27 11:51:35,431 [INFO] Exported styled timetable for MBA.Tech (AI)-III-M -> outputs/divisions_timetable.json\timetable_MBA.Tech_AI-III-M.xlsx
+2025-09-27 11:51:35,478 [INFO] Exported styled timetable for B.Tech (AI)-V-A -> outputs/divisions_timetable.json\timetable_B.Tech_AI-V-A.xlsx
+2025-09-27 11:51:35,519 [INFO] Exported styled timetable for MBA.Tech (AI)-V-M -> outputs/divisions_timetable.json\timetable_MBA.Tech_AI-V-M.xlsx
+2025-09-27 11:51:35,587 [INFO] Exported styled timetable for B.Tech (AI)-VII-A -> outputs/divisions_timetable.json\timetable_B.Tech_AI-VII-A.xlsx
+2025-09-27 11:51:35,621 [INFO] Exported styled timetable for UnknownDivision -> outputs/divisions_timetable.json\timetable_UnknownDivision.xlsx
+2025-09-27 11:51:35,692 [INFO] Exported styled timetable for Dr. Priyal Panchal -> outputs/divisions_timetable.json\faculty_Dr._Priyal_Panchal.xlsx
+2025-09-27 11:51:35,751 [INFO] Exported styled timetable for Dr. Sangitha Choudhary -> outputs/divisions_timetable.json\faculty_Dr._Sangitha_Choudhary.xlsx
+2025-09-27 11:51:35,816 [INFO] Exported styled timetable for Prof. Dilip Motwani -> outputs/divisions_timetable.json\faculty_Prof._Dilip_Motwani.xlsx
+2025-09-27 11:51:35,857 [INFO] Exported styled timetable for Prof. Jish Joy -> outputs/divisions_timetable.json\faculty_Prof._Jish_Joy.xlsx
+2025-09-27 11:51:35,895 [INFO] Exported styled timetable for Prof. Kapil Rathor -> outputs/divisions_timetable.json\faculty_Prof._Kapil_Rathor.xlsx
+2025-09-27 11:51:35,932 [INFO] Exported styled timetable for Prof. Prateeksha Shanoj -> outputs/divisions_timetable.json\faculty_Prof._Prateeksha_Shanoj.xlsx
+2025-09-27 11:51:35,972 [INFO] Exported styled timetable for Prof. Sapna Shah -> outputs/divisions_timetable.json\faculty_Prof._Sapna_Shah.xlsx
+2025-09-27 11:51:35,995 [INFO] Exported styled timetable for Prof. Sneha Talreja -> outputs/divisions_timetable.json\faculty_Prof._Sneha_Talreja.xlsx
+2025-09-27 11:51:36,018 [INFO] Scheduling process finished in 0:00:00.979109.

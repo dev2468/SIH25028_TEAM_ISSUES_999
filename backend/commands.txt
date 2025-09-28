@@ -1,0 +1,16 @@
+
+
+EXCEL_TO_JSON
+
+python excel_to_json.py elect.xlsx --out outputs
+
+
+SCHEDULER.PY:
+
+python scheduler.py -i outputs/divisions.json -o outputs/divisions_timetable.json
+
+
+FAST API:
+
+uvicorn main:app --reload
+
